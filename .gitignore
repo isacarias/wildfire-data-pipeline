@@ -1,0 +1,22 @@
+# Python cache and compiled files
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+env/
+
+# Airflow local files
+airflow/
+
+# Secrets and credentials
+*.env
+aws_credentials.json
+
+# Data files (optional if you don't want raw data in Git)
+*.csv
+*.parquet
+
