@@ -16,7 +16,9 @@ airflow/
 *.env
 aws_credentials.json
 
-# Data files (optional if you don't want raw data in Git)
+# Data files
 *.csv
 *.parquet
 
+# Ignore Mac system files
+.DS_Store
